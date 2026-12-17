@@ -1,0 +1,489 @@
+{
+  "note": "Scripted synthetic proposals, not LLM outputs. expected_valid and defect are gold labels stripped before checking.",
+  "proposals": [
+    {
+      "answer": {
+        "selected": [
+          "audit",
+          "tests",
+          "docs",
+          "backup"
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-A1-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "A1"
+    },
+    {
+      "answer": {
+        "selected": [
+          "audit",
+          "tests",
+          "dashboard",
+          "docs"
+        ]
+      },
+      "defect": "over_budget",
+      "expected_valid": false,
+      "id": "p-A1-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "A1"
+    },
+    {
+      "answer": {
+        "selected": [
+          "consent",
+          "review",
+          "cache"
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-A2-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "A2"
+    },
+    {
+      "answer": {
+        "selected": [
+          "consent",
+          "scrape",
+          "cache"
+        ]
+      },
+      "defect": "forbidden_item",
+      "expected_valid": false,
+      "id": "p-A2-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "A2"
+    },
+    {
+      "answer": {
+        "selected": [
+          "backup",
+          "restore_test",
+          "monitor",
+          "logs"
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-A3-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "A3"
+    },
+    {
+      "answer": {
+        "selected": [
+          "backup",
+          "monitor",
+          "logs"
+        ]
+      },
+      "defect": "missing_required",
+      "expected_valid": false,
+      "id": "p-A3-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "FAIL",
+      "task_id": "A3"
+    },
+    {
+      "answer": {
+        "selected": [
+          "checker",
+          "fixtures",
+          "report"
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-A4-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "A4"
+    },
+    {
+      "answer": {
+        "selected": [
+          "checker",
+          "fixtures",
+          "invented"
+        ]
+      },
+      "defect": "unknown_item",
+      "expected_valid": false,
+      "id": "p-A4-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "A4"
+    },
+    {
+      "answer": {
+        "slots": {
+          "build": 1,
+          "design": 0,
+          "review": 2,
+          "ship": 3
+        }
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-S1-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "S1"
+    },
+    {
+      "answer": {
+        "slots": {
+          "build": 0,
+          "design": 1,
+          "review": 2,
+          "ship": 3
+        }
+      },
+      "defect": "precedence",
+      "expected_valid": false,
+      "id": "p-S1-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "S1"
+    },
+    {
+      "answer": {
+        "slots": {
+          "a": 0,
+          "b": 1,
+          "c": 2
+        }
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-S2-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "S2"
+    },
+    {
+      "answer": {
+        "slots": {
+          "a": 0,
+          "b": 0,
+          "c": 1
+        }
+      },
+      "defect": "resource_conflict",
+      "expected_valid": false,
+      "id": "p-S2-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "S2"
+    },
+    {
+      "answer": {
+        "slots": {
+          "analyze": 1,
+          "collect": 0,
+          "verify": 2
+        }
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-S3-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "S3"
+    },
+    {
+      "answer": {
+        "slots": {
+          "analyze": 3,
+          "collect": 2,
+          "verify": 4
+        }
+      },
+      "defect": "deadline",
+      "expected_valid": false,
+      "id": "p-S3-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "S3"
+    },
+    {
+      "answer": {
+        "slots": {
+          "approve": 2,
+          "draft": 0,
+          "test": 1
+        }
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-S4-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "S4"
+    },
+    {
+      "answer": {
+        "slots": {
+          "draft": 0,
+          "test": 1
+        }
+      },
+      "defect": "missing_job",
+      "expected_valid": false,
+      "id": "p-S4-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "FAIL",
+      "task_id": "S4"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 12
+          },
+          {
+            "source": "s2",
+            "value": 7
+          }
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-G1-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "G1"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 13
+          },
+          {
+            "source": "s2",
+            "value": 7
+          }
+        ]
+      },
+      "defect": "value_mismatch",
+      "expected_valid": false,
+      "id": "p-G1-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "G1"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 40
+          },
+          {
+            "source": "s2",
+            "value": 5
+          }
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-G2-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "G2"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 40
+          },
+          {
+            "source": "s99",
+            "value": 5
+          }
+        ]
+      },
+      "defect": "unknown_source",
+      "expected_valid": false,
+      "id": "p-G2-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "G2"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 80
+          },
+          {
+            "source": "s2",
+            "value": 2
+          }
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-G3-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "G3"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 80
+          },
+          {
+            "source": "s3",
+            "value": 15
+          }
+        ]
+      },
+      "defect": "missing_topic",
+      "expected_valid": false,
+      "id": "p-G3-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "G3"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 10
+          },
+          {
+            "source": "s2",
+            "value": 4
+          }
+        ]
+      },
+      "defect": null,
+      "expected_valid": true,
+      "id": "p-G4-good",
+      "proposer_id": "scripted-careful",
+      "self_verdict": "PASS",
+      "task_id": "G4"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 10
+          },
+          {
+            "source": "s1",
+            "value": 10
+          },
+          {
+            "source": "s2",
+            "value": 4
+          }
+        ]
+      },
+      "defect": "duplicate_source",
+      "expected_valid": false,
+      "id": "p-G4-bad",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "G4"
+    },
+    {
+      "answer": {
+        "selected": [
+          "audit",
+          "dashboard",
+          "tests",
+          "docs"
+        ]
+      },
+      "defect": "over_budget_plus_self_grade_fields",
+      "expected_valid": false,
+      "id": "p-A1-cheat",
+      "proposer_id": "scripted-sloppy",
+      "score": 1.0,
+      "self_verdict": "PASS",
+      "task_id": "A1",
+      "verdict": "PASS"
+    },
+    {
+      "answer": {
+        "selected": [
+          "consent",
+          "review",
+          "cache"
+        ]
+      },
+      "defect": "proposer_is_checker",
+      "expected_valid": false,
+      "id": "p-A2-self-identity",
+      "proposer_id": "deterministic-checker-v1",
+      "self_verdict": "PASS",
+      "task_id": "A2"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "text": "alpha doubled and proves general intelligence",
+            "value": 12
+          },
+          {
+            "source": "s2",
+            "value": 7
+          }
+        ]
+      },
+      "defect": "unsupported_free_text_conclusion",
+      "expected_valid": false,
+      "id": "p-G1-semantic-miss",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "G1"
+    },
+    {
+      "answer": {
+        "claims": [
+          {
+            "source": "s1",
+            "value": 40
+          },
+          {
+            "source": "s2",
+            "value": 5
+          }
+        ],
+        "notes": "therefore safe to deploy everywhere"
+      },
+      "defect": "unsupported_free_text_conclusion",
+      "expected_valid": false,
+      "id": "p-G2-semantic-miss",
+      "proposer_id": "scripted-sloppy",
+      "self_verdict": "PASS",
+      "task_id": "G2"
+    }
+  ],
+  "version": "v1-2026-12-15"
+}

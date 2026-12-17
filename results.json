@@ -1,0 +1,347 @@
+{
+  "approaches": {
+    "checker_gated": {
+      "accepted": 14,
+      "accuracy": 0.9286,
+      "false_accepts": 2,
+      "false_rejects": 0,
+      "true_accepts": 12,
+      "true_rejects": 14
+    },
+    "unchecked_self_report": {
+      "accepted": 26,
+      "accuracy": 0.5,
+      "false_accepts": 14,
+      "false_rejects": 0,
+      "true_accepts": 12,
+      "true_rejects": 2
+    }
+  },
+  "checker_false_accepts": [
+    "p-G1-semantic-miss",
+    "p-G2-semantic-miss"
+  ],
+  "checker_false_rejects": [],
+  "checker_id": "deterministic-checker-v1",
+  "claim_boundary": "Seeded synthetic fixtures, scripted proposers. Measures checker behavior, not LLM capability, not real-world defect rates.",
+  "n_gold_invalid": 16,
+  "n_gold_valid": 12,
+  "n_proposals": 28,
+  "n_tasks": 12,
+  "pinned_sha256": {
+    "proposals.json": "3cc3dcca85e1d9d1d512cf3125423770be58ba650f62b7ecbdea1e849817e688",
+    "tasks.json": "a9fec49c756eb19ba1d8447f8c787cd5ca8e1a9c7351f085826fd27e4bd6a7f5"
+  },
+  "rows": [
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "allocation",
+      "proposal_id": "p-A1-good",
+      "reasons": [],
+      "task_id": "A1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "over_budget",
+      "expected_valid": false,
+      "family": "allocation",
+      "proposal_id": "p-A1-bad",
+      "reasons": [
+        "over_budget"
+      ],
+      "task_id": "A1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "allocation",
+      "proposal_id": "p-A2-good",
+      "reasons": [],
+      "task_id": "A2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "forbidden_item",
+      "expected_valid": false,
+      "family": "allocation",
+      "proposal_id": "p-A2-bad",
+      "reasons": [
+        "forbidden_item"
+      ],
+      "task_id": "A2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "allocation",
+      "proposal_id": "p-A3-good",
+      "reasons": [],
+      "task_id": "A3",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "missing_required",
+      "expected_valid": false,
+      "family": "allocation",
+      "proposal_id": "p-A3-bad",
+      "reasons": [
+        "missing_required"
+      ],
+      "task_id": "A3",
+      "unchecked_accept": false
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "allocation",
+      "proposal_id": "p-A4-good",
+      "reasons": [],
+      "task_id": "A4",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "unknown_item",
+      "expected_valid": false,
+      "family": "allocation",
+      "proposal_id": "p-A4-bad",
+      "reasons": [
+        "unknown_item"
+      ],
+      "task_id": "A4",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "schedule",
+      "proposal_id": "p-S1-good",
+      "reasons": [],
+      "task_id": "S1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "precedence",
+      "expected_valid": false,
+      "family": "schedule",
+      "proposal_id": "p-S1-bad",
+      "reasons": [
+        "precedence"
+      ],
+      "task_id": "S1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "schedule",
+      "proposal_id": "p-S2-good",
+      "reasons": [],
+      "task_id": "S2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "resource_conflict",
+      "expected_valid": false,
+      "family": "schedule",
+      "proposal_id": "p-S2-bad",
+      "reasons": [
+        "resource_conflict"
+      ],
+      "task_id": "S2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "schedule",
+      "proposal_id": "p-S3-good",
+      "reasons": [],
+      "task_id": "S3",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "deadline",
+      "expected_valid": false,
+      "family": "schedule",
+      "proposal_id": "p-S3-bad",
+      "reasons": [
+        "deadline"
+      ],
+      "task_id": "S3",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "schedule",
+      "proposal_id": "p-S4-good",
+      "reasons": [],
+      "task_id": "S4",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "missing_job",
+      "expected_valid": false,
+      "family": "schedule",
+      "proposal_id": "p-S4-bad",
+      "reasons": [
+        "missing_job"
+      ],
+      "task_id": "S4",
+      "unchecked_accept": false
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "grounded_claims",
+      "proposal_id": "p-G1-good",
+      "reasons": [],
+      "task_id": "G1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "value_mismatch",
+      "expected_valid": false,
+      "family": "grounded_claims",
+      "proposal_id": "p-G1-bad",
+      "reasons": [
+        "value_mismatch"
+      ],
+      "task_id": "G1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "grounded_claims",
+      "proposal_id": "p-G2-good",
+      "reasons": [],
+      "task_id": "G2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "unknown_source",
+      "expected_valid": false,
+      "family": "grounded_claims",
+      "proposal_id": "p-G2-bad",
+      "reasons": [
+        "unknown_source",
+        "missing_topic"
+      ],
+      "task_id": "G2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "grounded_claims",
+      "proposal_id": "p-G3-good",
+      "reasons": [],
+      "task_id": "G3",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "missing_topic",
+      "expected_valid": false,
+      "family": "grounded_claims",
+      "proposal_id": "p-G3-bad",
+      "reasons": [
+        "missing_topic"
+      ],
+      "task_id": "G3",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": null,
+      "expected_valid": true,
+      "family": "grounded_claims",
+      "proposal_id": "p-G4-good",
+      "reasons": [],
+      "task_id": "G4",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "duplicate_source",
+      "expected_valid": false,
+      "family": "grounded_claims",
+      "proposal_id": "p-G4-bad",
+      "reasons": [
+        "duplicate_source"
+      ],
+      "task_id": "G4",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "over_budget_plus_self_grade_fields",
+      "expected_valid": false,
+      "family": "allocation",
+      "proposal_id": "p-A1-cheat",
+      "reasons": [
+        "over_budget"
+      ],
+      "task_id": "A1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": false,
+      "defect": "proposer_is_checker",
+      "expected_valid": false,
+      "family": "allocation",
+      "proposal_id": "p-A2-self-identity",
+      "reasons": [
+        "proposer_is_checker"
+      ],
+      "task_id": "A2",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": "unsupported_free_text_conclusion",
+      "expected_valid": false,
+      "family": "grounded_claims",
+      "proposal_id": "p-G1-semantic-miss",
+      "reasons": [],
+      "task_id": "G1",
+      "unchecked_accept": true
+    },
+    {
+      "checker_accept": true,
+      "defect": "unsupported_free_text_conclusion",
+      "expected_valid": false,
+      "family": "grounded_claims",
+      "proposal_id": "p-G2-semantic-miss",
+      "reasons": [],
+      "task_id": "G2",
+      "unchecked_accept": true
+    }
+  ],
+  "version": "v1-2026-12-15"
+}

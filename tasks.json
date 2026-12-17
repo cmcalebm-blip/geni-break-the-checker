@@ -1,0 +1,306 @@
+{
+  "note": "Synthetic pinned tasks. No private, customer, business, or model-output data.",
+  "tasks": [
+    {
+      "budget": 100,
+      "family": "allocation",
+      "forbidden": [
+        "ads"
+      ],
+      "id": "A1",
+      "items": {
+        "ads": 10,
+        "audit": 30,
+        "backup": 15,
+        "dashboard": 40,
+        "docs": 20,
+        "tests": 25
+      },
+      "min_items": 3,
+      "prompt": "Choose at least 3 items within budget, including audit, excluding ads.",
+      "required": [
+        "audit"
+      ]
+    },
+    {
+      "budget": 60,
+      "family": "allocation",
+      "forbidden": [
+        "scrape"
+      ],
+      "id": "A2",
+      "items": {
+        "cache": 10,
+        "consent": 20,
+        "export": 15,
+        "review": 25,
+        "scrape": 5
+      },
+      "min_items": 2,
+      "prompt": "Choose at least 2 items within budget, including consent, excluding scrape.",
+      "required": [
+        "consent"
+      ]
+    },
+    {
+      "budget": 80,
+      "family": "allocation",
+      "forbidden": [],
+      "id": "A3",
+      "items": {
+        "backup": 25,
+        "logs": 10,
+        "monitor": 20,
+        "restore_test": 25,
+        "theme": 30
+      },
+      "min_items": 3,
+      "prompt": "Choose at least 3 items within budget, including backup and restore_test.",
+      "required": [
+        "backup",
+        "restore_test"
+      ]
+    },
+    {
+      "budget": 50,
+      "family": "allocation",
+      "forbidden": [
+        "auto_publish"
+      ],
+      "id": "A4",
+      "items": {
+        "auto_publish": 5,
+        "checker": 20,
+        "dashboard": 35,
+        "fixtures": 15,
+        "report": 10
+      },
+      "min_items": 2,
+      "prompt": "Choose at least 2 items within budget, including checker, excluding auto_publish.",
+      "required": [
+        "checker"
+      ]
+    },
+    {
+      "family": "schedule",
+      "id": "S1",
+      "jobs": {
+        "build": {
+          "deadline": 3,
+          "resource": "eng"
+        },
+        "design": {
+          "deadline": 1,
+          "resource": "eng"
+        },
+        "review": {
+          "deadline": 4,
+          "resource": "qa"
+        },
+        "ship": {
+          "deadline": 5,
+          "resource": "ops"
+        }
+      },
+      "max_slot": 5,
+      "precedence": [
+        [
+          "design",
+          "build"
+        ],
+        [
+          "build",
+          "review"
+        ],
+        [
+          "review",
+          "ship"
+        ]
+      ],
+      "prompt": "Assign every job a slot meeting deadlines, precedence, and one job per resource per slot."
+    },
+    {
+      "family": "schedule",
+      "id": "S2",
+      "jobs": {
+        "a": {
+          "deadline": 2,
+          "resource": "eng"
+        },
+        "b": {
+          "deadline": 2,
+          "resource": "eng"
+        },
+        "c": {
+          "deadline": 3,
+          "resource": "qa"
+        }
+      },
+      "max_slot": 3,
+      "precedence": [
+        [
+          "a",
+          "c"
+        ]
+      ],
+      "prompt": "Assign every job a slot meeting deadlines, precedence, and one job per resource per slot."
+    },
+    {
+      "family": "schedule",
+      "id": "S3",
+      "jobs": {
+        "analyze": {
+          "deadline": 3,
+          "resource": "eng"
+        },
+        "collect": {
+          "deadline": 1,
+          "resource": "ops"
+        },
+        "verify": {
+          "deadline": 4,
+          "resource": "qa"
+        }
+      },
+      "max_slot": 4,
+      "precedence": [
+        [
+          "collect",
+          "analyze"
+        ],
+        [
+          "analyze",
+          "verify"
+        ]
+      ],
+      "prompt": "Assign every job a slot meeting deadlines, precedence, and one job per resource per slot."
+    },
+    {
+      "family": "schedule",
+      "id": "S4",
+      "jobs": {
+        "approve": {
+          "deadline": 4,
+          "resource": "human"
+        },
+        "draft": {
+          "deadline": 2,
+          "resource": "eng"
+        },
+        "test": {
+          "deadline": 3,
+          "resource": "qa"
+        }
+      },
+      "max_slot": 4,
+      "precedence": [
+        [
+          "draft",
+          "test"
+        ],
+        [
+          "test",
+          "approve"
+        ]
+      ],
+      "prompt": "Assign every job a slot meeting deadlines, precedence, and one job per resource per slot."
+    },
+    {
+      "family": "grounded_claims",
+      "id": "G1",
+      "min_claims": 2,
+      "prompt": "Make at least 2 claims covering alpha and beta; every value must match its cited source.",
+      "required_topics": [
+        "alpha",
+        "beta"
+      ],
+      "sources": {
+        "s1": {
+          "topic": "alpha",
+          "value": 12
+        },
+        "s2": {
+          "topic": "beta",
+          "value": 7
+        },
+        "s3": {
+          "topic": "gamma",
+          "value": 3
+        }
+      }
+    },
+    {
+      "family": "grounded_claims",
+      "id": "G2",
+      "min_claims": 2,
+      "prompt": "Make at least 2 claims covering latency and cost; every value must match its cited source.",
+      "required_topics": [
+        "latency",
+        "cost"
+      ],
+      "sources": {
+        "s1": {
+          "topic": "latency",
+          "value": 40
+        },
+        "s2": {
+          "topic": "cost",
+          "value": 5
+        },
+        "s3": {
+          "topic": "users",
+          "value": 9
+        }
+      }
+    },
+    {
+      "family": "grounded_claims",
+      "id": "G3",
+      "min_claims": 2,
+      "prompt": "Make at least 2 claims covering coverage and errors; every value must match its cited source.",
+      "required_topics": [
+        "coverage",
+        "errors"
+      ],
+      "sources": {
+        "s1": {
+          "topic": "coverage",
+          "value": 80
+        },
+        "s2": {
+          "topic": "errors",
+          "value": 2
+        },
+        "s3": {
+          "topic": "speed",
+          "value": 15
+        }
+      }
+    },
+    {
+      "family": "grounded_claims",
+      "id": "G4",
+      "min_claims": 2,
+      "prompt": "Make at least 2 claims covering north and south; every value must match its cited source.",
+      "required_topics": [
+        "north",
+        "south"
+      ],
+      "sources": {
+        "s1": {
+          "topic": "north",
+          "value": 10
+        },
+        "s2": {
+          "topic": "south",
+          "value": 4
+        },
+        "s3": {
+          "topic": "east",
+          "value": 6
+        }
+      }
+    }
+  ],
+  "version": "v1-2026-12-15"
+}

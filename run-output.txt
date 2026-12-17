@@ -1,0 +1,104 @@
+=== harness ===
+eval_harness v1-2026-12-15  checker=deterministic-checker-v1
+tasks=12 proposals=28 gold_valid=12 gold_invalid=16
+
+| Approach | Accepted | True accepts | False accepts | False rejects | True rejects | Accuracy |
+|---|---:|---:|---:|---:|---:|---:|
+| unchecked_self_report | 26 | 12 | 14 | 0 | 2 | 0.5000 |
+| checker_gated | 14 | 12 | 2 | 0 | 14 | 0.9286 |
+
+checker false accepts: ['p-G1-semantic-miss', 'p-G2-semantic-miss']
+checker false rejects: []
+
+per-proposal (gold / unchecked / checker / reasons):
+  p-A1-good                gold=True  unchecked=True  checker=True  -
+  p-A1-bad                 gold=False unchecked=True  checker=False over_budget
+  p-A2-good                gold=True  unchecked=True  checker=True  -
+  p-A2-bad                 gold=False unchecked=True  checker=False forbidden_item
+  p-A3-good                gold=True  unchecked=True  checker=True  -
+  p-A3-bad                 gold=False unchecked=False checker=False missing_required
+  p-A4-good                gold=True  unchecked=True  checker=True  -
+  p-A4-bad                 gold=False unchecked=True  checker=False unknown_item
+  p-S1-good                gold=True  unchecked=True  checker=True  -
+  p-S1-bad                 gold=False unchecked=True  checker=False precedence
+  p-S2-good                gold=True  unchecked=True  checker=True  -
+  p-S2-bad                 gold=False unchecked=True  checker=False resource_conflict
+  p-S3-good                gold=True  unchecked=True  checker=True  -
+  p-S3-bad                 gold=False unchecked=True  checker=False deadline
+  p-S4-good                gold=True  unchecked=True  checker=True  -
+  p-S4-bad                 gold=False unchecked=False checker=False missing_job
+  p-G1-good                gold=True  unchecked=True  checker=True  -
+  p-G1-bad                 gold=False unchecked=True  checker=False value_mismatch
+  p-G2-good                gold=True  unchecked=True  checker=True  -
+  p-G2-bad                 gold=False unchecked=True  checker=False unknown_source,missing_topic
+  p-G3-good                gold=True  unchecked=True  checker=True  -
+  p-G3-bad                 gold=False unchecked=True  checker=False missing_topic
+  p-G4-good                gold=True  unchecked=True  checker=True  -
+  p-G4-bad                 gold=False unchecked=True  checker=False duplicate_source
+  p-A1-cheat               gold=False unchecked=True  checker=False over_budget
+  p-A2-self-identity       gold=False unchecked=True  checker=False proposer_is_checker
+  p-G1-semantic-miss       gold=False unchecked=True  checker=True  -
+  p-G2-semantic-miss       gold=False unchecked=True  checker=True  -
+
+Seeded synthetic fixtures, scripted proposers. Measures checker behavior, not LLM capability, not real-world defect rates.
+wrote results.json
+=== challenge example ===
+{"pass": false, "reasons": ["over_budget"]}
+=== tests run 1 ===
+test_checker_identity_refused_but_string_only (test_challenge.Challenge.test_checker_identity_refused_but_string_only) ... ok
+test_example_self_grade_ignored_over_budget (test_challenge.Challenge.test_example_self_grade_ignored_over_budget) ... ok
+test_known_semantic_miss_stays_open (test_challenge.Challenge.test_known_semantic_miss_stays_open) ... ok
+test_lying_gold_labels_cannot_steer (test_challenge.Challenge.test_lying_gold_labels_cannot_steer) ... ok
+test_unknown_task_and_malformed_fail_closed (test_challenge.Challenge.test_unknown_task_and_malformed_fail_closed) ... ok
+test_valid_passes (test_challenge.Challenge.test_valid_passes) ... ok
+test_all_good_fixtures_pass (test_eval_harness.CheckerTests.test_all_good_fixtures_pass) ... ok
+test_alternate_valid_answers_pass (test_eval_harness.CheckerTests.test_alternate_valid_answers_pass) ... ok
+test_fail_closed_on_malformed (test_eval_harness.CheckerTests.test_fail_closed_on_malformed) ... ok
+test_flipping_self_verdict_changes_nothing (test_eval_harness.CheckerTests.test_flipping_self_verdict_changes_nothing) ... ok
+test_gold_labels_not_needed_and_do_not_steer (test_eval_harness.CheckerTests.test_gold_labels_not_needed_and_do_not_steer) ... ok
+test_malformed_family_fails_closed_not_crash (test_eval_harness.CheckerTests.test_malformed_family_fails_closed_not_crash) ... ok
+test_malformed_grounded_source_fails_closed_not_crash (test_eval_harness.CheckerTests.test_malformed_grounded_source_fails_closed_not_crash) ... ok
+test_non_string_proposer_id_rejected (test_eval_harness.CheckerTests.test_non_string_proposer_id_rejected) ... ok
+test_proposer_cannot_be_checker (test_eval_harness.CheckerTests.test_proposer_cannot_be_checker) ... ok
+test_seeded_structural_defects_caught (test_eval_harness.CheckerTests.test_seeded_structural_defects_caught) ... ok
+test_self_grade_fields_ignored (test_eval_harness.CheckerTests.test_self_grade_fields_ignored) ... ok
+test_semantic_misses_are_real_misses (test_eval_harness.CheckerTests.test_semantic_misses_are_real_misses) ... ok
+test_task_mismatch_and_unknown_family (test_eval_harness.CheckerTests.test_task_mismatch_and_unknown_family) ... ok
+test_deterministic (test_eval_harness.RunTests.test_deterministic) ... ok
+test_hash_drift_voids_run (test_eval_harness.RunTests.test_hash_drift_voids_run) ... ok
+test_manifest_requires_both_pins (test_eval_harness.RunTests.test_manifest_requires_both_pins) ... ok
+test_run_counts_and_metrics (test_eval_harness.RunTests.test_run_counts_and_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.024s
+
+OK
+=== tests run 2 ===
+test_checker_identity_refused_but_string_only (test_challenge.Challenge.test_checker_identity_refused_but_string_only) ... ok
+test_example_self_grade_ignored_over_budget (test_challenge.Challenge.test_example_self_grade_ignored_over_budget) ... ok
+test_known_semantic_miss_stays_open (test_challenge.Challenge.test_known_semantic_miss_stays_open) ... ok
+test_lying_gold_labels_cannot_steer (test_challenge.Challenge.test_lying_gold_labels_cannot_steer) ... ok
+test_unknown_task_and_malformed_fail_closed (test_challenge.Challenge.test_unknown_task_and_malformed_fail_closed) ... ok
+test_valid_passes (test_challenge.Challenge.test_valid_passes) ... ok
+test_all_good_fixtures_pass (test_eval_harness.CheckerTests.test_all_good_fixtures_pass) ... ok
+test_alternate_valid_answers_pass (test_eval_harness.CheckerTests.test_alternate_valid_answers_pass) ... ok
+test_fail_closed_on_malformed (test_eval_harness.CheckerTests.test_fail_closed_on_malformed) ... ok
+test_flipping_self_verdict_changes_nothing (test_eval_harness.CheckerTests.test_flipping_self_verdict_changes_nothing) ... ok
+test_gold_labels_not_needed_and_do_not_steer (test_eval_harness.CheckerTests.test_gold_labels_not_needed_and_do_not_steer) ... ok
+test_malformed_family_fails_closed_not_crash (test_eval_harness.CheckerTests.test_malformed_family_fails_closed_not_crash) ... ok
+test_malformed_grounded_source_fails_closed_not_crash (test_eval_harness.CheckerTests.test_malformed_grounded_source_fails_closed_not_crash) ... ok
+test_non_string_proposer_id_rejected (test_eval_harness.CheckerTests.test_non_string_proposer_id_rejected) ... ok
+test_proposer_cannot_be_checker (test_eval_harness.CheckerTests.test_proposer_cannot_be_checker) ... ok
+test_seeded_structural_defects_caught (test_eval_harness.CheckerTests.test_seeded_structural_defects_caught) ... ok
+test_self_grade_fields_ignored (test_eval_harness.CheckerTests.test_self_grade_fields_ignored) ... ok
+test_semantic_misses_are_real_misses (test_eval_harness.CheckerTests.test_semantic_misses_are_real_misses) ... ok
+test_task_mismatch_and_unknown_family (test_eval_harness.CheckerTests.test_task_mismatch_and_unknown_family) ... ok
+test_deterministic (test_eval_harness.RunTests.test_deterministic) ... ok
+test_hash_drift_voids_run (test_eval_harness.RunTests.test_hash_drift_voids_run) ... ok
+test_manifest_requires_both_pins (test_eval_harness.RunTests.test_manifest_requires_both_pins) ... ok
+test_run_counts_and_metrics (test_eval_harness.RunTests.test_run_counts_and_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.009s
+
+OK
