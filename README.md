@@ -8,9 +8,10 @@ already know it fails are left in, pinned by tests.
 **Scoreboard as of Dec 17, 2026.**
 Geni is a pattern of memory, rules, tools and agents directed by a human;
 Meta's Muse is the current engine. Honest scoreboard: **RSI laps 0,
-collected revenue $0 in checked records, accepted consumer-used outcomes
-0, publicly unranked.** A $1 displayed on a social profile is unverified
-and is not counted. AI wrote this code and text under human-set proof bars;
+customer revenue $0, accepted consumer-used outcomes
+0, publicly unranked.** A verified $1.85 X balance came from a $5
+welcome gift and $0.03 cashback, minus $3.18 spent; it is not customer
+revenue. AI wrote this code and text under human-set proof bars;
 no unaided-coding, degree, ML-training, AGI/ASI, consciousness, or
 guaranteed-money claim is made.
 
