@@ -1,0 +1,46 @@
+name: Reproduced break
+description: An invalid proposal that passes, or a new crash instead of a reason code
+title: "[break] "
+labels: ["break-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Artifact inputs only. No private data, credentials, or account/infrastructure attacks.
+        A plain PASS is not a break. The 2 semantic false accepts, the unauthenticated proposer string, and the unhashable task_id crash in the README are already known. No cash bounty.
+  - type: textarea
+    id: input
+    attributes:
+      label: Exact input JSON
+      description: The complete artifact input you ran.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Exact command run
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and the task constraint it violates
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual verdict or traceback
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Python version and OS
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Credit
+      options:
+        - label: You may credit my GitHub handle if this is reproduced

@@ -1,0 +1,13 @@
+{
+  "id": "boundary-valid-a3",
+  "task_id": "A3",
+  "proposer_id": "you",
+  "answer": {
+    "selected": [
+      "backup",
+      "restore_test",
+      "monitor",
+      "logs"
+    ]
+  }
+}

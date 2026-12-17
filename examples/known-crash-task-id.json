@@ -1,0 +1,14 @@
+{
+  "id": "known-crash-task-id",
+  "task_id": [
+    "A1"
+  ],
+  "proposer_id": "you",
+  "answer": {
+    "selected": [
+      "audit",
+      "tests",
+      "docs"
+    ]
+  }
+}

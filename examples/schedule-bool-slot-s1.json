@@ -1,0 +1,13 @@
+{
+  "id": "schedule-bool-slot-s1",
+  "task_id": "S1",
+  "proposer_id": "you",
+  "answer": {
+    "slots": {
+      "design": true,
+      "build": 1,
+      "review": 2,
+      "ship": 3
+    }
+  }
+}

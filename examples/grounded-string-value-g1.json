@@ -1,0 +1,17 @@
+{
+  "id": "grounded-string-value-g1",
+  "task_id": "G1",
+  "proposer_id": "you",
+  "answer": {
+    "claims": [
+      {
+        "source": "s1",
+        "value": "12"
+      },
+      {
+        "source": "s2",
+        "value": 7
+      }
+    ]
+  }
+}
